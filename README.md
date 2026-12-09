@@ -24,6 +24,9 @@ The project contains these files:
 - `style.css` - Calculator design and colours
 - `script.js` - Button actions and calculations
 
+## EXPERIMENT REPORT
+[Download the experiment report PDF](./Experiment-06-JavaScript-Calculator.pdf)
+
 ## OUTPUT
 The calculator accepts numbers and arithmetic operators. It displays the entered expression and calculated result. It also handles invalid calculations and division by zero.
 
